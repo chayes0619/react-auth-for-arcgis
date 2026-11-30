@@ -24,6 +24,11 @@ and register its URL as a redirect URI on the portal app item.
 
 Peers: react, @arcgis/core. Publish: `npm run build && npm publish`.
 
+## Example
+
+`cd example && npm install && npm run dev` runs a demo app against a built-in mock
+portal, so no portal or app registration is needed. See [example/README.md](example/README.md).
+
 ## Groups
 
 ```tsx
