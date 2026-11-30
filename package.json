@@ -1,0 +1,56 @@
+{
+  "name": "react-auth-for-arcgis",
+  "version": "0.1.0",
+  "description": "React auth provider and hook for OAuth sign-in, for use with ArcGIS portals (wraps @arcgis/core IdentityManager)",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@arcgis/core": ">=4.28.0 <6",
+    "react": ">=18"
+  },
+  "devDependencies": {
+    "@arcgis/core": "^5.2.0",
+    "@types/react": "^18.3.0",
+    "react": "^18.3.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.5.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "license": "MIT",
+  "keywords": [
+    "react",
+    "oauth",
+    "authentication",
+    "portal",
+    "identity",
+    "for-arcgis"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YOUR-USERNAME/react-auth-for-arcgis.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YOUR-USERNAME/react-auth-for-arcgis/issues"
+  },
+  "homepage": "https://github.com/YOUR-USERNAME/react-auth-for-arcgis#readme",
+  "author": "YOUR NAME"
+}
