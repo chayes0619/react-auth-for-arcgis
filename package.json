@@ -24,8 +24,9 @@
     "test:watch": "vitest"
   },
   "peerDependencies": {
-    "@arcgis/core": ">=4.28.0 <6",
-    "react": ">=18"
+    "@arcgis/core": ">=5.2.0 <6",
+    "react": ">=18 <20",
+    "react-dom": ">=18 <20"
   },
   "devDependencies": {
     "@arcgis/core": "^5.2.0",
@@ -34,8 +35,8 @@
     "@types/react": "^18.3.0",
     "@types/react-dom": "^18.3.7",
     "jsdom": "^27.0.1",
-    "react": "^18.3.0",
-    "react-dom": "^18.3.1",
+    "react": "18.0.0",
+    "react-dom": "^18.0.0",
     "tsup": "^8.0.0",
     "typescript": "^5.5.0",
     "vitest": "^4.1.12"
